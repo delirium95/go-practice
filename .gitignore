@@ -1,0 +1,15 @@
+# Compiled binaries / build artifacts
+/bpf
+/hello
+*.exe
+*.out
+*.test
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+
+# Go
+vendor/
